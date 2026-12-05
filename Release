@@ -1,0 +1,16 @@
+Origin: packet-net
+Label: packet-net
+Suite: stable
+Codename: flat
+Date: Sat, 05 Dec 2026 11:17:00 +0000
+Architectures: all amd64 arm64 armhf
+Description: Public apt repository for packet-net packages (dapps, pdn-soundmodem, pdn-lin, axcall, axinetd, axlisten, axsocks, axtun, packetnet, pdn-bbs, pdn-bpqchat, pdn-convers, pdn-libax25, pdn-net, pdn-qso, tait-codeplug, tait-cli, nprflash)
+MD5Sum:
+ d639de4bebe2978f5b1253098b330ff3            86557 Packages
+ 66c83cb1f978e2463f437e22392cac6d            17114 Packages.gz
+SHA1:
+ 823c02339f047ad5b52bcc881c54b2f72a86b6eb            86557 Packages
+ b81488d7e2c5bbc71fd3a8b3089df3784ce7f7f1            17114 Packages.gz
+SHA256:
+ 039d2d5a461b4dc9ead7a8376005d37fa308e2805b7337796a3f80d7d02f1a63            86557 Packages
+ ab34fdc2a2589ea4306a111faef50c43829850514c9620ec27b97cd923fb2372            17114 Packages.gz
