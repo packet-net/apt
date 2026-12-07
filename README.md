@@ -22,7 +22,7 @@ Currently tracks the latest release of:
 - [tait-codeplug](https://github.com/M0LTE/tait-codeplug) - `tait-codeplug`
 - [tait-cli](https://github.com/M0LTE/tait-cli) - `tait-cli`
 - [nprflash](https://github.com/M0LTE/nprflash) - `nprflash` (`Architecture: all`)
-- [meshkeep](https://github.com/meshkeep/meshkeep) - `meshkeep`
+- [meshkeep](https://github.com/meshkeep/meshkeep-proxy) - `meshkeep`
 
 for `amd64`, `arm64` and `armhf`.
 
