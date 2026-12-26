@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: packet-net
+Label: packet-net
+Suite: stable
+Codename: flat
+Date: Sat, 26 Dec 2026 09:12:22 +0000
+Architectures: all amd64 arm64 armhf
+Description: Public apt repository for packet-net packages (dapps, pdn-soundmodem, pdn-lin, axcall, axinetd, axlisten, axsocks, axtun, packetnet, pdn-bbs, pdn-bpqchat, pdn-convers, pdn-libax25, pdn-net, pdn-qso, tait-codeplug, tait-cli, nprflash)
+MD5Sum:
+ 0f8d7a2d84eb4ef54fe278ee751de6b0            88960 Packages
+ 5b7148fb3af2cdc37514c9d63168fdfe            17695 Packages.gz
+SHA1:
+ 3601add90d6702e576e525b5a436afffd19bc844            88960 Packages
+ a0fc2d60b1c75bfac59b5845feb87d876ac53d9a            17695 Packages.gz
+SHA256:
+ 53bee1c1488057ee8e2616979fd8c961948c7e1c50be451f1d2ffcb981ea1902            88960 Packages
+ cca4ff132de903276775a7de7d77f23a42c1fd410bab7d7ea46793ffa458e69e            17695 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQT6bT9fzkfom9hKZ+SS7PBaZmwjnwUCay+E9wAKCRCS7PBaZmwj
+nyR5AQCgPz1qNsa7sjY7wP41KSQKoEflwWuJxIxYaRjWwwK4oQEA3OR1BjHJdX1s
+y81jRc5AddF7okMoex1aOyUpn8d3kAc=
+=Ys5+
+-----END PGP SIGNATURE-----
