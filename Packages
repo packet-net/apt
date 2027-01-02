@@ -1,0 +1,2025 @@
+Package: axcall
+Version: 0.23.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 16759
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12)
+Suggests: axsocks
+Filename: pool/axcall_0.23.0_armhf.deb
+Size: 6268324
+MD5sum: a8eae0f655d864a94c631822f045c96f
+SHA1: c95fa16b993011c5dd633d24cd37bd63f9bb701f
+SHA256: 8dd9942f18a4ea0d795e91987bd1f75c7aeb57d6fe3d6af48f11ed4e94b81082
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: connected-mode AX.25 terminal over KISS
+ Dials a remote AX.25 station, pipes your keyboard to it and its replies to
+ your screen, and disconnects cleanly. Line mode, 8 bit clean, transparent
+ CR/LF translation.
+ .
+ Unlike the axcall from ax25-apps, this one does not use the Linux kernel
+ AX.25 stack, which has been withdrawn. It carries its own AX.25 v2.2 data
+ link and speaks KISS to a TNC over a serial port or over TCP, so it needs no
+ kernel support, no kissattach, no axparms and no privilege. The command line
+ is deliberately the old one, so existing scripts mostly carry over.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axcall
+Version: 0.23.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 4290
+Depends: libc6 (>= 2.34)
+Suggests: axsocks
+Filename: pool/axcall_0.23.0_arm64.deb
+Size: 1402840
+MD5sum: 2c33d5f94cac2dd05c79ec4e11693a73
+SHA1: 0b270416fa760136b7a33facad2b85bf005da64c
+SHA256: e9178d237d0e30b76ae208c0cd60e162df21692f2ab6152c513140fedbefcc2f
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: connected-mode AX.25 terminal over KISS
+ Dials a remote AX.25 station, pipes your keyboard to it and its replies to
+ your screen, and disconnects cleanly. Line mode, 8 bit clean, transparent
+ CR/LF translation.
+ .
+ Unlike the axcall from ax25-apps, this one does not use the Linux kernel
+ AX.25 stack, which has been withdrawn. It carries its own AX.25 v2.2 data
+ link and speaks KISS to a TNC over a serial port or over TCP, so it needs no
+ kernel support, no kissattach, no axparms and no privilege. The command line
+ is deliberately the old one, so existing scripts mostly carry over.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axcall
+Version: 0.23.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 4095
+Depends: libc6 (>= 2.34)
+Suggests: axsocks
+Filename: pool/axcall_0.23.0_amd64.deb
+Size: 1569848
+MD5sum: a6fdeae79c65e31e155f7e4813fb2e31
+SHA1: 9e163329b341231ba13fe978000b061dbe7961ff
+SHA256: 8ae647e31a211b6d622cabc8601018b7166b30e1e684486ee050e46b5ae195b4
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: connected-mode AX.25 terminal over KISS
+ Dials a remote AX.25 station, pipes your keyboard to it and its replies to
+ your screen, and disconnects cleanly. Line mode, 8 bit clean, transparent
+ CR/LF translation.
+ .
+ Unlike the axcall from ax25-apps, this one does not use the Linux kernel
+ AX.25 stack, which has been withdrawn. It carries its own AX.25 v2.2 data
+ link and speaks KISS to a TNC over a serial port or over TCP, so it needs no
+ kernel support, no kissattach, no axparms and no privilege. The command line
+ is deliberately the old one, so existing scripts mostly carry over.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axinetd
+Version: 0.23.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 4548
+Depends: libc6 (>= 2.34)
+Filename: pool/axinetd_0.23.0_arm64.deb
+Size: 1500300
+MD5sum: fd5964677b206cb77010f3db1d6176ea
+SHA1: c8391ae2fe9bbdc5a98707923ac82eb02f235cb9
+SHA256: 56b34bb491d9c184ccae5949fc50cd6f785abf818039a5eab8896c4fc050da33
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: run a program for inbound AX.25 calls
+ Answers inbound AX.25 calls. Each call either runs a program with the session
+ on its standard input and output, or is forwarded to a local TCP service, so
+ writing a packet service becomes writing a program that reads stdin. This is
+ what ax25d did, without the kernel stack it depended on.
+ .
+ The callsign called is the whole address and so the whole routing decision;
+ there are no port numbers on the AX.25 side. The calling station is passed to
+ the program as %r in its arguments and as AX25_CALLER in its environment.
+ .
+ Carries its own AX.25 v2.2 data link and speaks KISS to a TNC over a serial
+ port or over TCP, so it needs no kernel support, no kissattach and no
+ privilege. It declines to run as root, because it runs programs on behalf of
+ whoever calls in and cannot drop privileges first.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axinetd
+Version: 0.23.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 4392
+Depends: libc6 (>= 2.34)
+Filename: pool/axinetd_0.23.0_amd64.deb
+Size: 1685960
+MD5sum: 30c9b1d784a21a4991a99109a9a8f186
+SHA1: 5854d322209fcc42fc8930cdf64ebd732e26563c
+SHA256: 0dae8b909cdaf8a635743b83775aba1927d1296929c3e194b119dc427677c4f3
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: run a program for inbound AX.25 calls
+ Answers inbound AX.25 calls. Each call either runs a program with the session
+ on its standard input and output, or is forwarded to a local TCP service, so
+ writing a packet service becomes writing a program that reads stdin. This is
+ what ax25d did, without the kernel stack it depended on.
+ .
+ The callsign called is the whole address and so the whole routing decision;
+ there are no port numbers on the AX.25 side. The calling station is passed to
+ the program as %r in its arguments and as AX25_CALLER in its environment.
+ .
+ Carries its own AX.25 v2.2 data link and speaks KISS to a TNC over a serial
+ port or over TCP, so it needs no kernel support, no kissattach and no
+ privilege. It declines to run as root, because it runs programs on behalf of
+ whoever calls in and cannot drop privileges first.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axinetd
+Version: 0.23.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 17278
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12)
+Filename: pool/axinetd_0.23.0_armhf.deb
+Size: 6454060
+MD5sum: 814bb433bb8409efcc87c63c0c15d300
+SHA1: f8c7a6a0e087f84ba6f1ce4738be215a8172e29e
+SHA256: bc5aad406a3876199170024c124d4f67a445a9f0f8ea89e45260cdfd516acfbc
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: run a program for inbound AX.25 calls
+ Answers inbound AX.25 calls. Each call either runs a program with the session
+ on its standard input and output, or is forwarded to a local TCP service, so
+ writing a packet service becomes writing a program that reads stdin. This is
+ what ax25d did, without the kernel stack it depended on.
+ .
+ The callsign called is the whole address and so the whole routing decision;
+ there are no port numbers on the AX.25 side. The calling station is passed to
+ the program as %r in its arguments and as AX25_CALLER in its environment.
+ .
+ Carries its own AX.25 v2.2 data link and speaks KISS to a TNC over a serial
+ port or over TCP, so it needs no kernel support, no kissattach and no
+ privilege. It declines to run as root, because it runs programs on behalf of
+ whoever calls in and cannot drop privileges first.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axlisten
+Version: 0.23.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 4135
+Depends: libc6 (>= 2.34)
+Suggests: axcall
+Filename: pool/axlisten_0.23.0_amd64.deb
+Size: 1593352
+MD5sum: 57605a0544cb670e507acd6bc358bf67
+SHA1: 71eed73bf8f10f49b141da72b63496ce62bcd15d
+SHA256: 25772fcac7d9848a312135c547e43b87e92b2eb056cd584e59634ce7ec789d6b
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: AX.25 channel monitor over KISS
+ Shows every AX.25 frame a TNC hears, decoded: addresses and digipeaters,
+ frame type, sequence numbers, and what the frame carries. Text is shown as
+ text; APRS, NET/ROM (with routing broadcasts), IP and ARP as a summary. Listens on any number of ports at once, and reopens a port
+ that goes away. JSON output is there for programs.
+ .
+ --classic gives the output and the options of the axlisten from ax25-apps,
+ for scripts and log parsers written against it.
+ .
+ Receive only: it never transmits and needs no callsign. It carries its own
+ AX.25 decoding and speaks KISS to a TNC over a serial port or over TCP, so it
+ needs no kernel AX.25 stack and no privilege.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axlisten
+Version: 0.23.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 17466
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12)
+Suggests: axcall
+Filename: pool/axlisten_0.23.0_armhf.deb
+Size: 6500336
+MD5sum: bc37dbbdcd7eb6ab87e149060e27a8fe
+SHA1: 094989db42cb5595b8f797a8a93665f764096f18
+SHA256: 8127f4aa9c97737d30da081e989c188426d2d34115b170e728fbc9eb1c5fe737
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: AX.25 channel monitor over KISS
+ Shows every AX.25 frame a TNC hears, decoded: addresses and digipeaters,
+ frame type, sequence numbers, and what the frame carries. Text is shown as
+ text; APRS, NET/ROM (with routing broadcasts), IP and ARP as a summary. Listens on any number of ports at once, and reopens a port
+ that goes away. JSON output is there for programs.
+ .
+ --classic gives the output and the options of the axlisten from ax25-apps,
+ for scripts and log parsers written against it.
+ .
+ Receive only: it never transmits and needs no callsign. It carries its own
+ AX.25 decoding and speaks KISS to a TNC over a serial port or over TCP, so it
+ needs no kernel AX.25 stack and no privilege.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axlisten
+Version: 0.23.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 4283
+Depends: libc6 (>= 2.34)
+Suggests: axcall
+Filename: pool/axlisten_0.23.0_arm64.deb
+Size: 1408648
+MD5sum: 83c6e10094ae92582fa568e6ad1aa799
+SHA1: e72e3b31d9e4fe0d1fcecb8c579fddc08f3e4927
+SHA256: ff050dbfad6da00de670cd3b66883719a449057d8cea350a838101b514bdd222
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: AX.25 channel monitor over KISS
+ Shows every AX.25 frame a TNC hears, decoded: addresses and digipeaters,
+ frame type, sequence numbers, and what the frame carries. Text is shown as
+ text; APRS, NET/ROM (with routing broadcasts), IP and ARP as a summary. Listens on any number of ports at once, and reopens a port
+ that goes away. JSON output is there for programs.
+ .
+ --classic gives the output and the options of the axlisten from ax25-apps,
+ for scripts and log parsers written against it.
+ .
+ Receive only: it never transmits and needs no callsign. It carries its own
+ AX.25 decoding and speaks KISS to a TNC over a serial port or over TCP, so it
+ needs no kernel AX.25 stack and no privilege.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axsocks
+Version: 0.23.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 16781
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12)
+Filename: pool/axsocks_0.23.0_armhf.deb
+Size: 6276244
+MD5sum: 7d33b4e7307a44dd380994a734973fc1
+SHA1: 702c84c6ddc2eb5fbc30b25bfa86347a7d173b96
+SHA256: 69300672b47ac469ad5a3c67705114326413fedeb0832a1484dbf8b509987eec
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: SOCKS5 proxy onto an AX.25 port
+ Puts a SOCKS5 proxy in front of one AX.25 port. Every connection it accepts
+ becomes a connected-mode AX.25 session to a callsign, and the bytes pass
+ through untouched, so curl, ssh, browsers and any HTTP library reach a packet
+ station over an ordinary socket without knowing what AX.25 is.
+ .
+ The mapping is exact rather than approximate: a connected-mode AX.25 session
+ is reliable, ordered and flow-controlled, and so is a TCP connection, so the
+ proxy opens a link, copies bytes, and closes the link when they run out.
+ Streams only; there is no UDP and no ping.
+ .
+ Carries its own AX.25 v2.2 data link and speaks KISS to a TNC over a serial
+ port or over TCP, so it needs no kernel support, no kissattach and no
+ privilege. Reads the same /etc/axcall/ports as axcall, plus an
+ /etc/axcall/hosts giving names to stations.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axsocks
+Version: 0.23.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 4125
+Depends: libc6 (>= 2.34)
+Filename: pool/axsocks_0.23.0_amd64.deb
+Size: 1582272
+MD5sum: f3c42e51606dbdc6d9138d4de5f931b0
+SHA1: 3dc69332bf935d6c3bf2e52574157a358b0d32b8
+SHA256: 4f9b0bf60d220fd3c23df1d694e7114ed4bb86148e2b7779c02b7cefe7bb1a24
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: SOCKS5 proxy onto an AX.25 port
+ Puts a SOCKS5 proxy in front of one AX.25 port. Every connection it accepts
+ becomes a connected-mode AX.25 session to a callsign, and the bytes pass
+ through untouched, so curl, ssh, browsers and any HTTP library reach a packet
+ station over an ordinary socket without knowing what AX.25 is.
+ .
+ The mapping is exact rather than approximate: a connected-mode AX.25 session
+ is reliable, ordered and flow-controlled, and so is a TCP connection, so the
+ proxy opens a link, copies bytes, and closes the link when they run out.
+ Streams only; there is no UDP and no ping.
+ .
+ Carries its own AX.25 v2.2 data link and speaks KISS to a TNC over a serial
+ port or over TCP, so it needs no kernel support, no kissattach and no
+ privilege. Reads the same /etc/axcall/ports as axcall, plus an
+ /etc/axcall/hosts giving names to stations.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axsocks
+Version: 0.23.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 4289
+Depends: libc6 (>= 2.34)
+Filename: pool/axsocks_0.23.0_arm64.deb
+Size: 1412676
+MD5sum: 485a64c592e5572b9d809a58a00afcc3
+SHA1: f24b7ff3a09ad771da60a17ec9dcf9aacca01e83
+SHA256: 8504937ab5b233b2dfad354b8e1ecc31c85898343b3c8f05cf8a8c809979e41c
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: SOCKS5 proxy onto an AX.25 port
+ Puts a SOCKS5 proxy in front of one AX.25 port. Every connection it accepts
+ becomes a connected-mode AX.25 session to a callsign, and the bytes pass
+ through untouched, so curl, ssh, browsers and any HTTP library reach a packet
+ station over an ordinary socket without knowing what AX.25 is.
+ .
+ The mapping is exact rather than approximate: a connected-mode AX.25 session
+ is reliable, ordered and flow-controlled, and so is a TCP connection, so the
+ proxy opens a link, copies bytes, and closes the link when they run out.
+ Streams only; there is no UDP and no ping.
+ .
+ Carries its own AX.25 v2.2 data link and speaks KISS to a TNC over a serial
+ port or over TCP, so it needs no kernel support, no kissattach and no
+ privilege. Reads the same /etc/axcall/ports as axcall, plus an
+ /etc/axcall/hosts giving names to stations.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axtun
+Version: 0.23.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 15292
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12)
+Filename: pool/axtun_0.23.0_armhf.deb
+Size: 5866744
+MD5sum: 9905460b7c0f0a6fd6669acf6b85555b
+SHA1: 6ba6339f08a83284f9a516438598397573ab485f
+SHA256: 14b7a3130812cf12f385d92abf76789e401f2787be03255eb285131189a0ae0a
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: IP over AX.25 on a TUN device
+ Carries IP over an AX.25 radio channel on a TUN device, so software that
+ already exists works over radio: ping, ssh, UDP, and a route to a remote
+ site's whole LAN. None of that is reachable through a stream proxy, which is
+ what axsocks and axinetd are.
+ .
+ Transmits IP in UI frames with PID 0xCC, because running IP inside a reliable
+ ARQ link sets two retransmission timers against the same loss and wrecks TCP's
+ round trip estimate. Accepts IP either way on receive, since both are
+ configured in the field. Answers AX.25 ARP, so a station that has not been
+ told about this one can still find it. Everything goes direct: layer 2
+ digipeating is not done here, so stations behind a repeater are not reachable.
+ .
+ Filters what goes out, and starts closed. An unfiltered IP interface on a
+ shared channel transmits mDNS, SSDP, NetBIOS and DHCP renewals unasked, under
+ the operator's personal licence; nothing is transmitted here that no rule
+ allows.
+ .
+ Carries its own AX.25 layer and speaks KISS to a TNC over a serial port or
+ over TCP, so it needs no kernel AX.25 stack and no kissattach. Creating the
+ interface needs CAP_NET_ADMIN; given a persistent device created in advance it
+ runs unprivileged.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axtun
+Version: 0.23.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 3143
+Depends: libc6 (>= 2.34)
+Filename: pool/axtun_0.23.0_amd64.deb
+Size: 1255824
+MD5sum: 2957cb6d05ccf6c36484c2158ff651ef
+SHA1: 64a794d4e22c9141bee74cbeb6364d4d9427e8b1
+SHA256: 15fafb2dab2bb389ce4ee5a5712dcfabd9e31747e3aaffba5866dfa40de87eb8
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: IP over AX.25 on a TUN device
+ Carries IP over an AX.25 radio channel on a TUN device, so software that
+ already exists works over radio: ping, ssh, UDP, and a route to a remote
+ site's whole LAN. None of that is reachable through a stream proxy, which is
+ what axsocks and axinetd are.
+ .
+ Transmits IP in UI frames with PID 0xCC, because running IP inside a reliable
+ ARQ link sets two retransmission timers against the same loss and wrecks TCP's
+ round trip estimate. Accepts IP either way on receive, since both are
+ configured in the field. Answers AX.25 ARP, so a station that has not been
+ told about this one can still find it. Everything goes direct: layer 2
+ digipeating is not done here, so stations behind a repeater are not reachable.
+ .
+ Filters what goes out, and starts closed. An unfiltered IP interface on a
+ shared channel transmits mDNS, SSDP, NetBIOS and DHCP renewals unasked, under
+ the operator's personal licence; nothing is transmitted here that no rule
+ allows.
+ .
+ Carries its own AX.25 layer and speaks KISS to a TNC over a serial port or
+ over TCP, so it needs no kernel AX.25 stack and no kissattach. Creating the
+ interface needs CAP_NET_ADMIN; given a persistent device created in advance it
+ runs unprivileged.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: axtun
+Version: 0.23.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 3254
+Depends: libc6 (>= 2.34)
+Filename: pool/axtun_0.23.0_arm64.deb
+Size: 1114428
+MD5sum: 690d91dbbf249bd953d4492995b3862f
+SHA1: 94a098f4db8de8937554a0a0983626ef0c2db110
+SHA256: 5e3d1891efc0af7b4cceff7d4aa20fb28eda0bb7c3a3bf37a188a497ddf8712f
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-ax25-tools
+Description: IP over AX.25 on a TUN device
+ Carries IP over an AX.25 radio channel on a TUN device, so software that
+ already exists works over radio: ping, ssh, UDP, and a route to a remote
+ site's whole LAN. None of that is reachable through a stream proxy, which is
+ what axsocks and axinetd are.
+ .
+ Transmits IP in UI frames with PID 0xCC, because running IP inside a reliable
+ ARQ link sets two retransmission timers against the same loss and wrecks TCP's
+ round trip estimate. Accepts IP either way on receive, since both are
+ configured in the field. Answers AX.25 ARP, so a station that has not been
+ told about this one can still find it. Everything goes direct: layer 2
+ digipeating is not done here, so stations behind a repeater are not reachable.
+ .
+ Filters what goes out, and starts closed. An unfiltered IP interface on a
+ shared channel transmits mDNS, SSDP, NetBIOS and DHCP renewals unasked, under
+ the operator's personal licence; nothing is transmitted here that no rule
+ allows.
+ .
+ Carries its own AX.25 layer and speaks KISS to a TNC over a serial port or
+ over TCP, so it needs no kernel AX.25 stack and no kissattach. Creating the
+ interface needs CAP_NET_ADMIN; given a persistent device created in advance it
+ runs unprivileged.
+ .
+ Self-contained: bundles its own .NET runtime, so no system runtime is
+ required.
+
+Package: dapps
+Version: 0.58.1
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 116552
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 6), libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63, libssl3t64 | libssl3 | libssl1.1, ca-certificates, tzdata, adduser
+Filename: pool/dapps_0.58.1_amd64.deb
+Size: 37640732
+MD5sum: 1b4cf7fa08381fdf3f09afe2402af57c
+SHA1: 7c768fabe03ec2899d5db89c64564d5f695f6d71
+SHA256: 2e03c9f13a4a9b47b2e370eb812347e029d5d971fe6ed0d1d9ccd5af9cf231fd
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/dapps
+Description: Store-and-forward messaging overlay for packet radio
+ DAPPS - Distributed Asynchronous Packet Pub-Sub - is a daemon you run beside
+ your packet node. Local applications publish and subscribe over MQTT or REST,
+ naming their destination as app@CALLSIGN; DAPPS finds a path and delivers when
+ it can, handling routing, forwarding, fragmenting, retrying and acking.
+ .
+ Backhaul is bearer-agnostic: BPQ over AGW, XRouter over RHPv2, and MeshCore.
+ .
+ Ships a systemd unit, enabled and started on install. There is no callsign to
+ configure up front - open the dashboard on http://<host>:5000/ and the /Setup
+ wizard takes the admin password, the callsign and the bearer. Deployment-level
+ overrides (bind address, ports) live in /etc/dapps/dapps.env.
+ .
+ Upgrades come from apt. The dashboard checks packet-net's apt repository
+ and, when a newer version is there, shows the apt command that installs it.
+ .
+ AGPL-3.0-or-later.
+
+Package: dapps
+Version: 0.58.1
+Architecture: armhf
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 109260
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12), libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63, libssl3t64 | libssl3 | libssl1.1, ca-certificates, tzdata, adduser
+Filename: pool/dapps_0.58.1_armhf.deb
+Size: 34968808
+MD5sum: c7a62cf4fe8b452635ec639961b353b9
+SHA1: 99f91b3d47a872bd73bc70ca2f11d0bd2661774d
+SHA256: c97fd997f78a216ef20fcc5b333aa56c49b48c1436e922f1747cccb009183d1b
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/dapps
+Description: Store-and-forward messaging overlay for packet radio
+ DAPPS - Distributed Asynchronous Packet Pub-Sub - is a daemon you run beside
+ your packet node. Local applications publish and subscribe over MQTT or REST,
+ naming their destination as app@CALLSIGN; DAPPS finds a path and delivers when
+ it can, handling routing, forwarding, fragmenting, retrying and acking.
+ .
+ Backhaul is bearer-agnostic: BPQ over AGW, XRouter over RHPv2, and MeshCore.
+ .
+ Ships a systemd unit, enabled and started on install. There is no callsign to
+ configure up front - open the dashboard on http://<host>:5000/ and the /Setup
+ wizard takes the admin password, the callsign and the bearer. Deployment-level
+ overrides (bind address, ports) live in /etc/dapps/dapps.env.
+ .
+ Upgrades come from apt. The dashboard checks packet-net's apt repository
+ and, when a newer version is there, shows the apt command that installs it.
+ .
+ AGPL-3.0-or-later.
+
+Package: dapps
+Version: 0.58.1
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 125492
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 6), libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63, libssl3t64 | libssl3 | libssl1.1, ca-certificates, tzdata, adduser
+Filename: pool/dapps_0.58.1_arm64.deb
+Size: 33945576
+MD5sum: a41a0e25c476188f263ffcb1326e7929
+SHA1: 156721f1fd55c923b0850f02473945e9655241de
+SHA256: c0d3f8e8b0997a93e640d878b548c3d97282b7623771b3665adfff4e3fc5aa42
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/dapps
+Description: Store-and-forward messaging overlay for packet radio
+ DAPPS - Distributed Asynchronous Packet Pub-Sub - is a daemon you run beside
+ your packet node. Local applications publish and subscribe over MQTT or REST,
+ naming their destination as app@CALLSIGN; DAPPS finds a path and delivers when
+ it can, handling routing, forwarding, fragmenting, retrying and acking.
+ .
+ Backhaul is bearer-agnostic: BPQ over AGW, XRouter over RHPv2, and MeshCore.
+ .
+ Ships a systemd unit, enabled and started on install. There is no callsign to
+ configure up front - open the dashboard on http://<host>:5000/ and the /Setup
+ wizard takes the admin password, the callsign and the bearer. Deployment-level
+ overrides (bind address, ports) live in /etc/dapps/dapps.env.
+ .
+ Upgrades come from apt. The dashboard checks packet-net's apt repository
+ and, when a newer version is there, shows the apt command that installs it.
+ .
+ AGPL-3.0-or-later.
+
+Package: meshkeep
+Version: 0.2.2
+Architecture: amd64
+Maintainer: meshkeep maintainers <noreply@packet-net.github.io>
+Installed-Size: 4937
+Depends: adduser
+Filename: pool/meshkeep_0.2.2_amd64.deb
+Size: 1939648
+MD5sum: 0dc26eb45079f6c4f5c0de4ba7295ff5
+SHA1: a3739525fdf27be986c2eb0e5732819977a86b3c
+SHA256: b26600c7b44fbae9345d0bd617e15a91f269dd3e476c62ef0a1ac8f2fdac4f9f
+Section: net
+Priority: optional
+Homepage: https://github.com/M0LTE/meshkeep
+Description: storing proxy and web client for MeshCore companion radios
+ meshkeep keeps a permanent connection to a MeshCore companion radio, stores
+ every message it receives, and lets several MeshCore apps and web browsers
+ use the radio at once without missing messages.
+
+Package: meshkeep
+Version: 0.2.2
+Architecture: armhf
+Maintainer: meshkeep maintainers <noreply@packet-net.github.io>
+Installed-Size: 4670
+Depends: adduser
+Filename: pool/meshkeep_0.2.2_armhf.deb
+Size: 1722108
+MD5sum: 8b68350278a6e836c830b7720815f875
+SHA1: fc75662cc28562b062631e8ba309b64b7b68f8d0
+SHA256: 7984706c1306df26e2822e17bde17210fc40f2155c5c19a10d03db8960405cb9
+Section: net
+Priority: optional
+Homepage: https://github.com/M0LTE/meshkeep
+Description: storing proxy and web client for MeshCore companion radios
+ meshkeep keeps a permanent connection to a MeshCore companion radio, stores
+ every message it receives, and lets several MeshCore apps and web browsers
+ use the radio at once without missing messages.
+
+Package: meshkeep
+Version: 0.2.2
+Architecture: arm64
+Maintainer: meshkeep maintainers <noreply@packet-net.github.io>
+Installed-Size: 4551
+Depends: adduser
+Filename: pool/meshkeep_0.2.2_arm64.deb
+Size: 1678940
+MD5sum: 0501fe9251c6109c7f9e8371cd54ffc8
+SHA1: cdc724b24cbc8ff6af7cf9081392df16df763074
+SHA256: a6fe5290ae9d97de613139a1e352ff5d2e17ddb161cffe4f6ccf4185507d589c
+Section: net
+Priority: optional
+Homepage: https://github.com/M0LTE/meshkeep
+Description: storing proxy and web client for MeshCore companion radios
+ meshkeep keeps a permanent connection to a MeshCore companion radio, stores
+ every message it receives, and lets several MeshCore apps and web browsers
+ use the radio at once without missing messages.
+
+Package: nprflash
+Version: 1.0.0
+Architecture: all
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 148
+Depends: python3 (>= 3.10), python3-serial
+Filename: pool/nprflash_1.0.0_all.deb
+Size: 21060
+MD5sum: 7951953dd358bd7bc007e4bb08c34d5d
+SHA1: c3e1834003fc559220e2b659fd6403461b06984c
+SHA256: 49a03fafd043f2cc2577e6c5285d47fe9a8f188c5b36034fae3a320fb9f66152
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/nprflash
+Description: firmware tooling for the NPR-H 3.0 packet radio modem
+ Build .nfw firmware containers, flash them to an NPR-H 3.0 over the
+ bootloader's USB serial port or across the network to a running unit, and read
+ the application's serial console to confirm what the modem is actually
+ running.
+ .
+ This package uses the Python already on the system rather than bundling an
+ interpreter, so it is architecture-independent and installs the same on a
+ Raspberry Pi as on a server.
+ .
+ GPL-3.0-or-later.
+
+Package: packet-term
+Version: 0.3.20
+Architecture: armhf
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 80612
+Depends: libc6, libgcc-s1, libstdc++6, libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63
+Filename: pool/packet-term_armhf.deb
+Size: 27125586
+MD5sum: 0e1a3a8ae56f8c94a927207cad32e83d
+SHA1: 99798080d7786e89b487462599bc4e530378e96d
+SHA256: c7a49059a42f30f161675becaf5179382372177ff38d2a9af3d813bef12315e9
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/packet-term-tui
+Description: Terminal UI for AX.25 connected-mode sessions over a KISS modem
+ A full-screen terminal for AX.25 connected-mode packet radio: a frame monitor,
+ a conversation pane and an input line, driving one session at a time through
+ a KISS modem on a USB serial port (--port) or a KISS-over-TCP listener (--tcp).
+ .
+ Run it as yourself: there is no service and no system-wide configuration.
+ Built on the Packet.NET libraries.
+
+Package: packet-term
+Version: 0.3.20
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 83744
+Depends: libc6, libgcc-s1, libstdc++6, libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63
+Filename: pool/packet-term_amd64.deb
+Size: 28046026
+MD5sum: 3fceb7fa3af018e7978d727900c167ca
+SHA1: 1e8c7c3ba6fb1f7addc769f7d2e63e858dffff92
+SHA256: 21250a875e38062025b288d9ea0475db9d78c6765bd575917cf13a39db83938e
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/packet-term-tui
+Description: Terminal UI for AX.25 connected-mode sessions over a KISS modem
+ A full-screen terminal for AX.25 connected-mode packet radio: a frame monitor,
+ a conversation pane and an input line, driving one session at a time through
+ a KISS modem on a USB serial port (--port) or a KISS-over-TCP listener (--tcp).
+ .
+ Run it as yourself: there is no service and no system-wide configuration.
+ Built on the Packet.NET libraries.
+
+Package: packet-term
+Version: 0.3.20
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 90896
+Depends: libc6, libgcc-s1, libstdc++6, libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63
+Filename: pool/packet-term_arm64.deb
+Size: 26015948
+MD5sum: c08b136a995e5bfb8b0d6e51793de9da
+SHA1: 61327728dbbe51d46113f3c75f53b27d365e244f
+SHA256: 6e9a048b165854603cd978ec3f6f5af0849dbb0010aa24aa33edb361b224c4ab
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/packet-term-tui
+Description: Terminal UI for AX.25 connected-mode sessions over a KISS modem
+ A full-screen terminal for AX.25 connected-mode packet radio: a frame monitor,
+ a conversation pane and an input line, driving one session at a time through
+ a KISS modem on a USB serial port (--port) or a KISS-over-TCP listener (--tcp).
+ .
+ Run it as yourself: there is no service and no system-wide configuration.
+ Built on the Packet.NET libraries.
+
+Package: packetnet
+Version: 0.85.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: adduser, curl, libc6 (>= 2.34), libstdc++6 (>= 12), polkitd | policykit-1, libhamlib-utils
+Recommends: python3, avahi-daemon, avahi-utils, libasound2t64 | libasound2
+Filename: pool/packetnet_armhf.deb
+Size: 57068468
+MD5sum: 4a5e736a3625d6ad4140be1442eba18f
+SHA1: 06e341b7b784b0df668304cfb740c7c3cb676262
+SHA256: 5e98f2e37b786f5bed4d9d23ed815016e43e06feaae4798f9fa078d10271a981
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/packet.net
+Description: Packet.NET AX.25 packet-radio node (pdn)
+ A modern AX.25 v2.2 packet-radio node host built on .NET. Connected-mode
+ sessions over KISS (serial/USB or TCP) and AX.25-over-UDP, with a telnet
+ console and an HTTP management surface. Self-contained: bundles its own
+ .NET runtime, so no system runtime is required.
+
+Package: packetnet
+Version: 0.85.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: adduser, curl, libc6 (>= 2.34), libstdc++6 (>= 6), polkitd | policykit-1, libhamlib-utils
+Recommends: python3, avahi-daemon, avahi-utils, libasound2t64 | libasound2
+Filename: pool/packetnet_amd64.deb
+Size: 59812204
+MD5sum: ac7ca1229bd646404301e12ecd60b83e
+SHA1: 596ba9966bc9f6b2ebb6d843a0b2d11e855bc918
+SHA256: 1a979d58cc75b588e04d5ba36479e430cc8a47b7089fd311417ba14af6a378e7
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/packet.net
+Description: Packet.NET AX.25 packet-radio node (pdn)
+ A modern AX.25 v2.2 packet-radio node host built on .NET. Connected-mode
+ sessions over KISS (serial/USB or TCP) and AX.25-over-UDP, with a telnet
+ console and an HTTP management surface. Self-contained: bundles its own
+ .NET runtime, so no system runtime is required.
+
+Package: packetnet
+Version: 0.85.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: adduser, curl, libc6 (>= 2.34), libstdc++6 (>= 6), polkitd | policykit-1, libhamlib-utils
+Recommends: python3, avahi-daemon, avahi-utils, libasound2t64 | libasound2
+Filename: pool/packetnet_arm64.deb
+Size: 52184204
+MD5sum: c0745dce6469321c09fcd56334798131
+SHA1: 8ed0ab54f53b42cac05603caa354b0f0397a8fb8
+SHA256: 2c68205d9748fa5d92d1926318557e99a960b157f739aefc4bb9e0fc18ca2f1d
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/packet.net
+Description: Packet.NET AX.25 packet-radio node (pdn)
+ A modern AX.25 v2.2 packet-radio node host built on .NET. Connected-mode
+ sessions over KISS (serial/USB or TCP) and AX.25-over-UDP, with a telnet
+ console and an HTTP management surface. Self-contained: bundles its own
+ .NET runtime, so no system runtime is required.
+
+Package: pdn-bbs
+Version: 0.4.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Recommends: packetnet
+Filename: pool/pdn-bbs_0.4.0_armhf.deb
+Size: 34317792
+MD5sum: f22610d0a869192716eb8d3d298741f9
+SHA1: ceb73edcc9f5ca36d093ed9aa5362ec19d295489
+SHA256: d0c50838c4d34d1bb9468f24365dedc2f0151eefbae0071a4ec358e93a0e0b59
+Section: misc
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-bbs
+Description: Packet-radio BBS app package for the Packet.NET node (pdn)
+ A ground-up packet-radio mailbox — personal mail, bulletins and NTS traffic
+ with FBB-compatible store-and-forward and webmail. Ships as a Packet.NET app
+ PACKAGE: pdn discovers it under /usr/share/packetnet/apps/bbs and the node
+ owner enables it from the control panel. Self-contained: bundles its own .NET
+ runtime, so no system runtime is required. Inert without the packetnet node
+ host (hence the soft Recommends), but installable standalone.
+
+Package: pdn-bbs
+Version: 0.4.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Recommends: packetnet
+Filename: pool/pdn-bbs_0.4.0_amd64.deb
+Size: 35809476
+MD5sum: 9e1c453fd3103ae2f3927f6c1f248a5b
+SHA1: 692ec63a7874699267826b61e2e0244f6bf57978
+SHA256: 9341667a29408d4c0f12bc1d78fc1ebaffc5c7d942c3a75a8704c2b4fbcccdab
+Section: misc
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-bbs
+Description: Packet-radio BBS app package for the Packet.NET node (pdn)
+ A ground-up packet-radio mailbox — personal mail, bulletins and NTS traffic
+ with FBB-compatible store-and-forward and webmail. Ships as a Packet.NET app
+ PACKAGE: pdn discovers it under /usr/share/packetnet/apps/bbs and the node
+ owner enables it from the control panel. Self-contained: bundles its own .NET
+ runtime, so no system runtime is required. Inert without the packetnet node
+ host (hence the soft Recommends), but installable standalone.
+
+Package: pdn-bbs
+Version: 0.4.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Recommends: packetnet
+Filename: pool/pdn-bbs_0.4.0_arm64.deb
+Size: 32431340
+MD5sum: e67be3f48e61e926b2af4b8bb1f5d0df
+SHA1: 90c93814bd847ba882b0c3e400321a29be50ceb3
+SHA256: eb20e0686549fe3a3a58fa73c7a280deae16d4aedd78682d55306cc7524ca601
+Section: misc
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-bbs
+Description: Packet-radio BBS app package for the Packet.NET node (pdn)
+ A ground-up packet-radio mailbox — personal mail, bulletins and NTS traffic
+ with FBB-compatible store-and-forward and webmail. Ships as a Packet.NET app
+ PACKAGE: pdn discovers it under /usr/share/packetnet/apps/bbs and the node
+ owner enables it from the control panel. Self-contained: bundles its own .NET
+ runtime, so no system runtime is required. Inert without the packetnet node
+ host (hence the soft Recommends), but installable standalone.
+
+Package: pdn-bpqchat
+Version: 0.2.1
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 11484
+Recommends: packetnet
+Filename: pool/pdn-bpqchat_0.2.1_arm64.deb
+Size: 3513216
+MD5sum: 560a31aa251e6d97ceb18a1729dbeac9
+SHA1: 6717250ce75604ae9f77987d600f0aa763b7687c
+SHA256: dea1cf745e1752943a7b8e150db66f2f44dc3539b78a26cf2f00818384fe1bee
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-bpqchat
+Description: BPQ-Chat-compatible chat node app package for the Packet.NET node (pdn)
+ A BPQ-Chat-compatible chat node — multi-user chat for RF and web users that
+ peers with the BPQ Chat network. Ships as a Packet.NET app PACKAGE: pdn
+ discovers it under /usr/share/packetnet/apps/bpqchat and the node owner enables
+ it from the control panel (default off). A single static Go binary — no runtime
+ or shared-library dependencies. Inert without the packetnet node host (hence the
+ soft Recommends), but installable standalone.
+
+Package: pdn-bpqchat
+Version: 0.2.1
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 11804
+Recommends: packetnet
+Filename: pool/pdn-bpqchat_0.2.1_armhf.deb
+Size: 3575708
+MD5sum: 8fb42528ddbda0018fbd59fd5067a1bd
+SHA1: 92701cb50f10340f036fcc7a051f497f49dfbb02
+SHA256: 3917b63af6137624f367f73b38624df47304d7f654f9a6d53640fa07b8f7581d
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-bpqchat
+Description: BPQ-Chat-compatible chat node app package for the Packet.NET node (pdn)
+ A BPQ-Chat-compatible chat node — multi-user chat for RF and web users that
+ peers with the BPQ Chat network. Ships as a Packet.NET app PACKAGE: pdn
+ discovers it under /usr/share/packetnet/apps/bpqchat and the node owner enables
+ it from the control panel (default off). A single static Go binary — no runtime
+ or shared-library dependencies. Inert without the packetnet node host (hence the
+ soft Recommends), but installable standalone.
+
+Package: pdn-bpqchat
+Version: 0.2.1
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 12288
+Recommends: packetnet
+Filename: pool/pdn-bpqchat_0.2.1_amd64.deb
+Size: 4107764
+MD5sum: 6d4dc0e29ae032ef34b151af5919ef19
+SHA1: f10f97fb11741e0ffe7572cb7d94eb3ed5b753b7
+SHA256: 3918c712014ed4960f4933bf5a28fd1dd5c2cd55eb5befd8b61438bd14fe0fa0
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-bpqchat
+Description: BPQ-Chat-compatible chat node app package for the Packet.NET node (pdn)
+ A BPQ-Chat-compatible chat node — multi-user chat for RF and web users that
+ peers with the BPQ Chat network. Ships as a Packet.NET app PACKAGE: pdn
+ discovers it under /usr/share/packetnet/apps/bpqchat and the node owner enables
+ it from the control panel (default off). A single static Go binary — no runtime
+ or shared-library dependencies. Inert without the packetnet node host (hence the
+ soft Recommends), but installable standalone.
+
+Package: pdn-convers
+Version: 0.1.5
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Recommends: packetnet
+Filename: pool/pdn-convers_0.1.5_arm64.deb
+Size: 29887536
+MD5sum: eb54dec09bd6a263332905dfb6722989
+SHA1: f10f57ce7cf8b84b399ce86dd03223eb85c16e0c
+SHA256: 73a85baca847ef06671d25e66ee2d5c7550fd95101cb3177a9bfefb8a2a8c9f5
+Section: misc
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-convers
+Description: Packet-radio convers (round-table chat) app package for the Packet.NET node (pdn)
+ A ground-up packet-radio convers node — round-table chat for RF and web users,
+ joining the worldwide convers network as a single leaf node. Ships as a Packet.NET
+ app PACKAGE: pdn discovers it under /usr/share/packetnet/apps/convers and the node
+ owner enables it from the control panel. Self-contained: bundles its own .NET
+ runtime, so no system runtime is required. Inert without the packetnet node host
+ (hence the soft Recommends), but installable standalone.
+
+Package: pdn-convers
+Version: 0.1.5
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Recommends: packetnet
+Filename: pool/pdn-convers_0.1.5_armhf.deb
+Size: 31751032
+MD5sum: dfb107edb08a43b747e45403559e0566
+SHA1: 26255cd06136ea418a274c28ab85d69d534073a1
+SHA256: 44241a16793dd12245e69fea2bf2aaa84050b036d09d3dfbebf39f6f686c8ae2
+Section: misc
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-convers
+Description: Packet-radio convers (round-table chat) app package for the Packet.NET node (pdn)
+ A ground-up packet-radio convers node — round-table chat for RF and web users,
+ joining the worldwide convers network as a single leaf node. Ships as a Packet.NET
+ app PACKAGE: pdn discovers it under /usr/share/packetnet/apps/convers and the node
+ owner enables it from the control panel. Self-contained: bundles its own .NET
+ runtime, so no system runtime is required. Inert without the packetnet node host
+ (hence the soft Recommends), but installable standalone.
+
+Package: pdn-convers
+Version: 0.1.5
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Recommends: packetnet
+Filename: pool/pdn-convers_0.1.5_amd64.deb
+Size: 33244924
+MD5sum: 20f3ccb2564e9af9ca0c13869bb100a6
+SHA1: d8b4213a91d8ff4d8be40b4f0dd5421fefcae056
+SHA256: afb5ba04857a81e7a715ee84c7a75ab3333eacb59e40c7844320556fffc0b60b
+Section: misc
+Priority: optional
+Homepage: https://github.com/m0lte/pdn-convers
+Description: Packet-radio convers (round-table chat) app package for the Packet.NET node (pdn)
+ A ground-up packet-radio convers node — round-table chat for RF and web users,
+ joining the worldwide convers network as a single leaf node. Ships as a Packet.NET
+ app PACKAGE: pdn discovers it under /usr/share/packetnet/apps/convers and the node
+ owner enables it from the control panel. Self-contained: bundles its own .NET
+ runtime, so no system runtime is required. Inert without the packetnet node host
+ (hence the soft Recommends), but installable standalone.
+
+Package: pdn-libax25
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: libc6
+Recommends: packetnet
+Filename: pool/pdn-libax25_0.1.0_amd64.deb
+Size: 336920
+MD5sum: 63a106b5be8ab6e6a7ba83eed9d05f5d
+SHA1: 9457072c14b0d243bc49ed679df4e6fb3381e64f
+SHA256: 2b8538ddfeebb3cfada6b8919bcfd5e0666885ca49d1602339d24b23f50df61b
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-libax25
+Description: AF_AX25 seam for the pdn AX.25 stack (opt-in LD_PRELOAD shim)
+ Lets unmodified Linux ham-radio applications (ax25-apps, ax25-tools, FBB, ...)
+ use the pdn AX.25 stack (packet.net) instead of the Linux kernel AF_AX25 stack,
+ which was removed from mainline in Linux 7.1.
+ .
+ Ships two native LGPL-3.0 artifacts into the PRIVATE path /usr/lib/pdn-libax25/
+ (never the default library path, so system AX.25 is not hijacked):
+ libax25.so.1, a drop-in for ve7fet libax25's helper/axports ABI; and
+ ax25-interpose.so, an LD_PRELOAD libc interposer that routes AF_AX25 sockets to
+ a pdn node over RHPv2. Turn the shim on per-command with the pdn-ax25 wrapper,
+ e.g. `pdn-ax25 axcall radio GB7RDG`. Loosely coupled to the node over RHPv2.
+
+Package: pdn-libax25
+Version: 0.1.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: libc6
+Recommends: packetnet
+Filename: pool/pdn-libax25_0.1.0_armhf.deb
+Size: 343608
+MD5sum: aa74668e8d86dbeaade7aa594745a402
+SHA1: 44953215567591bff22b5860816bca91f54c38f8
+SHA256: f78648ca96bc52dc015eea62c6cefec645184dfc44ec9338ed2854027a65fc1f
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-libax25
+Description: AF_AX25 seam for the pdn AX.25 stack (opt-in LD_PRELOAD shim)
+ Lets unmodified Linux ham-radio applications (ax25-apps, ax25-tools, FBB, ...)
+ use the pdn AX.25 stack (packet.net) instead of the Linux kernel AF_AX25 stack,
+ which was removed from mainline in Linux 7.1.
+ .
+ Ships two native LGPL-3.0 artifacts into the PRIVATE path /usr/lib/pdn-libax25/
+ (never the default library path, so system AX.25 is not hijacked):
+ libax25.so.1, a drop-in for ve7fet libax25's helper/axports ABI; and
+ ax25-interpose.so, an LD_PRELOAD libc interposer that routes AF_AX25 sockets to
+ a pdn node over RHPv2. Turn the shim on per-command with the pdn-ax25 wrapper,
+ e.g. `pdn-ax25 axcall radio GB7RDG`. Loosely coupled to the node over RHPv2.
+
+Package: pdn-libax25
+Version: 0.1.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: libc6
+Recommends: packetnet
+Filename: pool/pdn-libax25_0.1.0_arm64.deb
+Size: 329102
+MD5sum: fd5a2675de74f15a72482d4fbd8adf10
+SHA1: 56dc9f5015518ac5929eeeb57b22eb094c8f5abf
+SHA256: c879002fdf3f89278e8f0824bc57c633a43f541d90fd03b3e18dcecfd4dbc29f
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-libax25
+Description: AF_AX25 seam for the pdn AX.25 stack (opt-in LD_PRELOAD shim)
+ Lets unmodified Linux ham-radio applications (ax25-apps, ax25-tools, FBB, ...)
+ use the pdn AX.25 stack (packet.net) instead of the Linux kernel AF_AX25 stack,
+ which was removed from mainline in Linux 7.1.
+ .
+ Ships two native LGPL-3.0 artifacts into the PRIVATE path /usr/lib/pdn-libax25/
+ (never the default library path, so system AX.25 is not hijacked):
+ libax25.so.1, a drop-in for ve7fet libax25's helper/axports ABI; and
+ ax25-interpose.so, an LD_PRELOAD libc interposer that routes AF_AX25 sockets to
+ a pdn node over RHPv2. Turn the shim on per-command with the pdn-ax25 wrapper,
+ e.g. `pdn-ax25 axcall radio GB7RDG`. Loosely coupled to the node over RHPv2.
+
+Package: pdn-lin
+Version: 0.6.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 111572
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), libasound2 | libasound2t64, libfontconfig1, libx11-6, libice6, libsm6
+Recommends: pipewire-bin
+Filename: pool/pdn-lin_0.6.0_arm64.deb
+Size: 30170956
+MD5sum: 1d2e14984406beb9bedb3008dbb5980e
+SHA1: 2e85ce057082c263bed81e93dba844917d34786f
+SHA256: a539b936160e65e5d457f9b065e012d6bc6c9b429fb706c1e39dcddb4fdeefff
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-win
+Description: AX.25 packet radio terminal with a built-in soundcard modem
+ pdn-lin is pdn-win for Linux: a packet radio terminal on the packet.net
+ AX.25 stack with pdn-soundmodem running inside it. Plug in a USB radio
+ interface (an AIOC or a CM108 dongle) with an FM radio on it, choose the
+ mode, set the levels with the level helper and connect.
+ .
+ A monitor, tabbed sessions, a heard list, spectrum and waterfall, all in
+ dockable panes. FM modes: AFSK 1200 (plain, IL2P+CRC, FX.25) and QPSK 3600.
+ .
+ Installs a udev rule giving the logged-in user and the audio group the
+ CM108 and AIOC PTT (hidraw) nodes and the AIOC's serial port, and a
+ WirePlumber 0.5 rule that keeps the desktop's sound server off the AIOC
+ (the WirePlumber 0.4 version is in /usr/share/doc/pdn-lin/examples).
+ .
+ AGPL-3.0-or-later.
+
+Package: pdn-lin
+Version: 0.6.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 104820
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), libasound2 | libasound2t64, libfontconfig1, libx11-6, libice6, libsm6
+Recommends: pipewire-bin
+Filename: pool/pdn-lin_0.6.0_amd64.deb
+Size: 33334484
+MD5sum: 8f974de0d54aa969a2d231af29f7e506
+SHA1: 02abff06b009199f1dd387018302916653062685
+SHA256: 51482cdec097e556ead826fc5d2da6862a434bf755ec4a88cf820e10464162b7
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-win
+Description: AX.25 packet radio terminal with a built-in soundcard modem
+ pdn-lin is pdn-win for Linux: a packet radio terminal on the packet.net
+ AX.25 stack with pdn-soundmodem running inside it. Plug in a USB radio
+ interface (an AIOC or a CM108 dongle) with an FM radio on it, choose the
+ mode, set the levels with the level helper and connect.
+ .
+ A monitor, tabbed sessions, a heard list, spectrum and waterfall, all in
+ dockable panes. FM modes: AFSK 1200 (plain, IL2P+CRC, FX.25) and QPSK 3600.
+ .
+ Installs a udev rule giving the logged-in user and the audio group the
+ CM108 and AIOC PTT (hidraw) nodes and the AIOC's serial port, and a
+ WirePlumber 0.5 rule that keeps the desktop's sound server off the AIOC
+ (the WirePlumber 0.4 version is in /usr/share/doc/pdn-lin/examples).
+ .
+ AGPL-3.0-or-later.
+
+Package: pdn-linmail
+Version: 6.0.25.41-pdn2
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 621
+Depends: libc6 (>= 2.36)
+Recommends: packetnet
+Filename: pool/pdn-linmail_6.0.25.41-pdn2_amd64.deb
+Size: 227948
+MD5sum: 43172c678ecd5ff6a42802442e52e2ca
+SHA1: 4626a007848de9b76a39487372c3aed2bd79ce3d
+SHA256: f84e0349c98b3985ceb66c80ed8c802e41ae3fb9938d261bc8ffb7776c23a84d
+Section: misc
+Priority: optional
+Homepage: https://github.com/packet-net/linmail-pdn
+Description: LinBPQ mail BBS app package for the Packet.NET node (pdn)
+ The LinBPQ mail server (G8BPQ's BPQMail) built on its own and connected to a
+ Packet.NET node over RHPv2: personal mail, bulletins, FBB B1/B2 forwarding
+ and webmail through the node's control panel. Ships as a Packet.NET app
+ PACKAGE: pdn discovers it under /usr/share/packetnet/apps/linmail and the node
+ owner enables it from the control panel. Inert without the packetnet node
+ host (hence the soft Recommends), but installable standalone.
+
+Package: pdn-linmail
+Version: 6.0.25.41-pdn2
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 471
+Depends: libc6 (>= 2.36)
+Recommends: packetnet
+Filename: pool/pdn-linmail_6.0.25.41-pdn2_armhf.deb
+Size: 204492
+MD5sum: 96e45149195ed62c8dc2271ec16708a1
+SHA1: f5d5d2404bc80626e5c9e34f593fec79c9ad0ce3
+SHA256: 48b93ed340014e703745b01da9ce669653237361088f47e9622090decd3a3b7b
+Section: misc
+Priority: optional
+Homepage: https://github.com/packet-net/linmail-pdn
+Description: LinBPQ mail BBS app package for the Packet.NET node (pdn)
+ The LinBPQ mail server (G8BPQ's BPQMail) built on its own and connected to a
+ Packet.NET node over RHPv2: personal mail, bulletins, FBB B1/B2 forwarding
+ and webmail through the node's control panel. Ships as a Packet.NET app
+ PACKAGE: pdn discovers it under /usr/share/packetnet/apps/linmail and the node
+ owner enables it from the control panel. Inert without the packetnet node
+ host (hence the soft Recommends), but installable standalone.
+
+Package: pdn-linmail
+Version: 6.0.25.41-pdn2
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Installed-Size: 656
+Depends: libc6 (>= 2.36)
+Recommends: packetnet
+Filename: pool/pdn-linmail_6.0.25.41-pdn2_arm64.deb
+Size: 211860
+MD5sum: 3e1a49ae4b735cb4165759738aeeefdb
+SHA1: e24b861b9bfcdd4131761c20ff6e05866b52ad61
+SHA256: de28f021212c4cbc6d07d46f8a68fe7f6101b4df6f676f801a57da5be5ac2199
+Section: misc
+Priority: optional
+Homepage: https://github.com/packet-net/linmail-pdn
+Description: LinBPQ mail BBS app package for the Packet.NET node (pdn)
+ The LinBPQ mail server (G8BPQ's BPQMail) built on its own and connected to a
+ Packet.NET node over RHPv2: personal mail, bulletins, FBB B1/B2 forwarding
+ and webmail through the node's control panel. Ships as a Packet.NET app
+ PACKAGE: pdn discovers it under /usr/share/packetnet/apps/linmail and the node
+ owner enables it from the control panel. Inert without the packetnet node
+ host (hence the soft Recommends), but installable standalone.
+
+Package: pdn-mailcast-headend
+Version: 0.44.0
+Architecture: armhf
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 80116
+Depends: libc6 (>= 2.34), libgcc-s1, adduser, libstdc++6 (>= 12)
+Recommends: pdn-soundmodem
+Filename: pool/pdn-mailcast-headend_0.44.0_armhf.deb
+Size: 26545724
+MD5sum: 96059c3d8d85394c60b5aa2043112563
+SHA1: 8850dc27d1afc1b36bb0209091198d650cba67ac
+SHA256: 4b3928627588312d5fa7c5a6abd8acf8a323a5fd529153613e41a2c1a93cd6da
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-mailcast
+Description: head end for the daily packet bulletin service
+ Takes bulletins from the station's BBS as a forwarding partner and, once a
+ day, sends them through the station's own pdn-soundmodem: a transmit
+ lease, a calibration tone, then RaptorQ-coded MS110D bursts that receivers
+ rebuild and hand to their own BBS. It drives pdn-soundmodem over KISS and its
+ HTTP API and never opens the radio itself. Self-contained: it bundles its own
+ .NET runtime.
+
+Package: pdn-mailcast-headend
+Version: 0.44.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 89860
+Depends: libc6 (>= 2.27), libgcc-s1, adduser, libstdc++6 (>= 8)
+Recommends: pdn-soundmodem
+Filename: pool/pdn-mailcast-headend_0.44.0_arm64.deb
+Size: 25059840
+MD5sum: 94ca61a29ed33d1039930af0c3cd809e
+SHA1: c961dd4d0544c375a3c459dbc5f3fc4cdb462946
+SHA256: 4d63e84fbf9694ffdf5f3279743b2aada416321044c54fa4c8d4804847d94521
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-mailcast
+Description: head end for the daily packet bulletin service
+ Takes bulletins from the station's BBS as a forwarding partner and, once a
+ day, sends them through the station's own pdn-soundmodem: a transmit
+ lease, a calibration tone, then RaptorQ-coded MS110D bursts that receivers
+ rebuild and hand to their own BBS. It drives pdn-soundmodem over KISS and its
+ HTTP API and never opens the radio itself. Self-contained: it bundles its own
+ .NET runtime.
+
+Package: pdn-mailcast-headend
+Version: 0.44.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 82696
+Depends: libc6 (>= 2.27), libgcc-s1, adduser, libstdc++6 (>= 8)
+Recommends: pdn-soundmodem
+Filename: pool/pdn-mailcast-headend_0.44.0_amd64.deb
+Size: 27689192
+MD5sum: 0eee898ebeb8e3b585080f992bca48b4
+SHA1: e15cbfb3a3930a572092f7d0cc61ed3fc276ea2d
+SHA256: f26a7d09daa9b4f3f0f479d253099792cfb6de35e9a2896f208de7c223fe3841
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-mailcast
+Description: head end for the daily packet bulletin service
+ Takes bulletins from the station's BBS as a forwarding partner and, once a
+ day, sends them through the station's own pdn-soundmodem: a transmit
+ lease, a calibration tone, then RaptorQ-coded MS110D bursts that receivers
+ rebuild and hand to their own BBS. It drives pdn-soundmodem over KISS and its
+ HTTP API and never opens the radio itself. Self-contained: it bundles its own
+ .NET runtime.
+
+Package: pdn-mailcast-receiver
+Version: 0.44.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 85776
+Depends: libc6 (>= 2.27), libgcc-s1, libssl3 | libssl3t64 | libssl1.1, libasound2 | libasound2t64, adduser, libstdc++6 (>= 8)
+Filename: pool/pdn-mailcast-receiver_0.44.0_amd64.deb
+Size: 29727596
+MD5sum: 464223e160896aa5dbcb94b48abc20a8
+SHA1: 8992e02c455491509b96c476bd95e68229474b1b
+SHA256: f963e5ed720124dba5485ed6005f513dbb82342f95b39bbb362f4172cc781c87
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-mailcast
+Description: receiver for mailcast packet bulletin transmissions
+ Listens to M0LTE's hourly bulletin transmissions on 40 m, through a sound card
+ on your radio or the Wessex web SDR, rebuilds each bulletin from the pieces
+ it hears, and hands it to your local LinBPQ or FBB mail as a forwarding
+ partner would. It never transmits. Self-contained: it bundles its own .NET
+ runtime and pdn-soundmodem's MS110D modem.
+
+Package: pdn-mailcast-receiver
+Version: 0.44.0
+Architecture: armhf
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 83196
+Depends: libc6 (>= 2.34), libgcc-s1, libssl3 | libssl3t64 | libssl1.1, libasound2 | libasound2t64, adduser, libstdc++6 (>= 12)
+Filename: pool/pdn-mailcast-receiver_0.44.0_armhf.deb
+Size: 28442376
+MD5sum: cbb7d7018334d4f64a1f3b92d43ab75e
+SHA1: 5d655ee554a6024aa7a0bfab443ae4c10ac31bf0
+SHA256: be6939b1b3dc93d0dd36719d7f86123d924494a42f7e64dd777783805efbed1f
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-mailcast
+Description: receiver for mailcast packet bulletin transmissions
+ Listens to M0LTE's hourly bulletin transmissions on 40 m, through a sound card
+ on your radio or the Wessex web SDR, rebuilds each bulletin from the pieces
+ it hears, and hands it to your local LinBPQ or FBB mail as a forwarding
+ partner would. It never transmits. Self-contained: it bundles its own .NET
+ runtime and pdn-soundmodem's MS110D modem.
+
+Package: pdn-mailcast-receiver
+Version: 0.44.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 92956
+Depends: libc6 (>= 2.27), libgcc-s1, libssl3 | libssl3t64 | libssl1.1, libasound2 | libasound2t64, adduser, libstdc++6 (>= 8)
+Filename: pool/pdn-mailcast-receiver_0.44.0_arm64.deb
+Size: 27078332
+MD5sum: e825ac95d1c6f7d03c26c9bac32726fd
+SHA1: 7a74d85420abcc783fbe9825f462b1be77acf1fb
+SHA256: a48e74d7937ea6b30f650e9b78feee33e938159a41c83e4f0d9adb08edcb7399
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-mailcast
+Description: receiver for mailcast packet bulletin transmissions
+ Listens to M0LTE's hourly bulletin transmissions on 40 m, through a sound card
+ on your radio or the Wessex web SDR, rebuilds each bulletin from the pieces
+ it hears, and hands it to your local LinBPQ or FBB mail as a forwarding
+ partner would. It never transmits. Self-contained: it bundles its own .NET
+ runtime and pdn-soundmodem's MS110D modem.
+
+Package: pdn-net
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: libc6, libgcc-s1, libstdc++6
+Recommends: packetnet, iproute2
+Filename: pool/pdn-net_0.1.0_amd64.deb
+Size: 28313536
+MD5sum: 780ca4e81642757cd3c75df919403d71
+SHA1: 1c7ed909324b9cefbf906718be97e22022f43d3d
+SHA256: 31e1329a979db9e3e8f8c4b6dbad1eea0423008c9f17bbdc9bb6569d927cf24d
+Section: net
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-net
+Description: IP-over-packet-radio TUN host stack (pdn-net)
+ Brings up a pdn0 TUN interface and bridges IP packets to and from AX.25 UI
+ frames (standard IP-over-AX.25, PID 0xCC) through a Packet.NET (pdn) node over
+ RHPv2. Ordinary Linux IP software - ssh, mosh, mqtt, ping - runs unmodified
+ over packet radio; nothing in the application knows it is talking over radio.
+ .
+ Self-contained: bundles its own .NET runtime, so no system .NET is required.
+ The systemd unit ships DISABLED - configure /etc/pdn-net/pdn-net.json and
+ assign the pdn0 interface an address, then `systemctl enable --now pdn-net`.
+
+Package: pdn-net
+Version: 0.1.0
+Architecture: armhf
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: libc6, libgcc-s1, libstdc++6
+Recommends: packetnet, iproute2
+Filename: pool/pdn-net_0.1.0_armhf.deb
+Size: 26505974
+MD5sum: 5834de5793d74336fcadcc6c61d8302e
+SHA1: b4e2315bd7ef81ba1b6f40801250a74e973b8d0b
+SHA256: 46dc6da0c101e7b390e2ff48b221dce207c843a63976c821a956a49bec3daf22
+Section: net
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-net
+Description: IP-over-packet-radio TUN host stack (pdn-net)
+ Brings up a pdn0 TUN interface and bridges IP packets to and from AX.25 UI
+ frames (standard IP-over-AX.25, PID 0xCC) through a Packet.NET (pdn) node over
+ RHPv2. Ordinary Linux IP software - ssh, mosh, mqtt, ping - runs unmodified
+ over packet radio; nothing in the application knows it is talking over radio.
+ .
+ Self-contained: bundles its own .NET runtime, so no system .NET is required.
+ The systemd unit ships DISABLED - configure /etc/pdn-net/pdn-net.json and
+ assign the pdn0 interface an address, then `systemctl enable --now pdn-net`.
+
+Package: pdn-net
+Version: 0.1.0
+Architecture: arm64
+Maintainer: Tom Fanning <tom@m0lte.uk>
+Depends: libc6, libgcc-s1, libstdc++6
+Recommends: packetnet, iproute2
+Filename: pool/pdn-net_0.1.0_arm64.deb
+Size: 26022280
+MD5sum: 7ce48036fd898b230a365e12fdd286fe
+SHA1: 481a467df6e62e83014036f832b2288d4abbeb35
+SHA256: a7c7e93affc4806eb3818c2d4a4a3c1e777315d49d5e5884eb90645e2dadbab5
+Section: net
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-net
+Description: IP-over-packet-radio TUN host stack (pdn-net)
+ Brings up a pdn0 TUN interface and bridges IP packets to and from AX.25 UI
+ frames (standard IP-over-AX.25, PID 0xCC) through a Packet.NET (pdn) node over
+ RHPv2. Ordinary Linux IP software - ssh, mosh, mqtt, ping - runs unmodified
+ over packet radio; nothing in the application knows it is talking over radio.
+ .
+ Self-contained: bundles its own .NET runtime, so no system .NET is required.
+ The systemd unit ships DISABLED - configure /etc/pdn-net/pdn-net.json and
+ assign the pdn0 interface an address, then `systemctl enable --now pdn-net`.
+
+Package: pdn-ofdm
+Version: 0.128.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 123899
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), libasound2t64 | libasound2, libsqlite3-0 (>= 3.34)
+Recommends: alsa-utils
+Filename: pool/pdn-ofdm_0.128.0_arm64.deb
+Size: 29454048
+MD5sum: 48ae4f5705d55fdd0ddb2adbde13578c
+SHA1: 85d75881a847b27bf33bf2133b0f8c3fbaf53de5
+SHA256: 20028e1ef24e715fc981a159072f7600b84cdb3b5f849a0c4338a61b6bdbdfe2
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-soundmodem
+Description: Adaptive OFDM-FM packet-radio tool for bench and field work
+ A small command-line tool that drives the adaptive OFDM-FM modem directly:
+ one sound device, one PTT, one channel. It listens, sends datagrams, times
+ pings and runs AX.25 connections without a KISS server or a config file.
+ .
+ This build was made with M0LTE.OfdmFm 0.10.3, which does the
+ waveform. pdn-ofdm --version prints the tool and library versions together,
+ and /usr/lib/pdn-ofdm/BUILD.txt names the source commit.
+ .
+ Self-contained: it carries its own .NET runtime. The package installs no
+ service, no config file and no system user; run it by hand.
+
+Package: pdn-ofdm
+Version: 0.128.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 109271
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), libasound2t64 | libasound2, libsqlite3-0 (>= 3.34)
+Recommends: alsa-utils
+Filename: pool/pdn-ofdm_0.128.0_amd64.deb
+Size: 33700144
+MD5sum: cec77d31a197290edd80f8b61d5e8173
+SHA1: 4934410b2eae21bb98e840f0a0d4e68fa5d763f7
+SHA256: 97704309d0c36a6ad441726dc984733914c77805a61be9bd6f925e2dfff9c3a5
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-soundmodem
+Description: Adaptive OFDM-FM packet-radio tool for bench and field work
+ A small command-line tool that drives the adaptive OFDM-FM modem directly:
+ one sound device, one PTT, one channel. It listens, sends datagrams, times
+ pings and runs AX.25 connections without a KISS server or a config file.
+ .
+ This build was made with M0LTE.OfdmFm 0.10.3, which does the
+ waveform. pdn-ofdm --version prints the tool and library versions together,
+ and /usr/lib/pdn-ofdm/BUILD.txt names the source commit.
+ .
+ Self-contained: it carries its own .NET runtime. The package installs no
+ service, no config file and no system user; run it by hand.
+
+Package: pdn-qso
+Version: 0.11.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 88152
+Depends: libc6, libgcc-s1, libstdc++6, libasound2 | libasound2t64
+Filename: pool/pdn-qso_amd64.deb
+Size: 29531070
+MD5sum: 356651d18cfa62d121bfbe88bfa75a42
+SHA1: 072bf207336eac51742810461b555e2bca218e21
+SHA256: 42eae8e327e038a99f8eac4f76501564506daa10e6f2ebb34c2d463f71cacc2c
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-qso
+Description: Interactive two-way testing over the pdn-soundmodem modems
+ A full-screen terminal tool for two stations to talk to each other over any of
+ the pdn-soundmodem modems: a Monitor pane that shows every frame heard, a
+ keyboard-to-keyboard Chat with an acknowledged ARQ, a fountain-coded File
+ transfer, and a Perf mode that produces numbers you can screenshot.
+ .
+ Drives a FlexRadio 6000-series over the LAN, a sound card with a CM108 PTT
+ widget, or a public UberSDR web receiver for listening only.
+ .
+ Run it as yourself: there is no service and no system-wide configuration.
+ Settings are written to ~/.config/pdn-qso/config.json on first run.
+ .
+ AGPL-3.0-or-later.
+
+Package: pdn-qso
+Version: 0.11.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 95184
+Depends: libc6, libgcc-s1, libstdc++6, libasound2 | libasound2t64
+Filename: pool/pdn-qso_arm64.deb
+Size: 27567310
+MD5sum: b08c586b5288b025ce662f112b7d2870
+SHA1: 9c333927d97e317e17a984569a4c5ee10d48a1dd
+SHA256: 25e46815b53f254f07ae961f529688a941cdbec99f76b9ef385cb6ab36603a84
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-qso
+Description: Interactive two-way testing over the pdn-soundmodem modems
+ A full-screen terminal tool for two stations to talk to each other over any of
+ the pdn-soundmodem modems: a Monitor pane that shows every frame heard, a
+ keyboard-to-keyboard Chat with an acknowledged ARQ, a fountain-coded File
+ transfer, and a Perf mode that produces numbers you can screenshot.
+ .
+ Drives a FlexRadio 6000-series over the LAN, a sound card with a CM108 PTT
+ widget, or a public UberSDR web receiver for listening only.
+ .
+ Run it as yourself: there is no service and no system-wide configuration.
+ Settings are written to ~/.config/pdn-qso/config.json on first run.
+ .
+ AGPL-3.0-or-later.
+
+Package: pdn-qso
+Version: 0.11.0
+Architecture: armhf
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 84492
+Depends: libc6, libgcc-s1, libstdc++6, libasound2 | libasound2t64
+Filename: pool/pdn-qso_armhf.deb
+Size: 28549284
+MD5sum: e9e67a82d5315bdb6f72c0e7d2bd72a7
+SHA1: 87f6c6ee3ab9afca1e6b636793dc7607d6750217
+SHA256: f8c06f1eb5ce1cc1dc44b73963b239e96769e074555a5cdf23929411f06315c9
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-qso
+Description: Interactive two-way testing over the pdn-soundmodem modems
+ A full-screen terminal tool for two stations to talk to each other over any of
+ the pdn-soundmodem modems: a Monitor pane that shows every frame heard, a
+ keyboard-to-keyboard Chat with an acknowledged ARQ, a fountain-coded File
+ transfer, and a Perf mode that produces numbers you can screenshot.
+ .
+ Drives a FlexRadio 6000-series over the LAN, a sound card with a CM108 PTT
+ widget, or a public UberSDR web receiver for listening only.
+ .
+ Run it as yourself: there is no service and no system-wide configuration.
+ Settings are written to ~/.config/pdn-qso/config.json on first run.
+ .
+ AGPL-3.0-or-later.
+
+Package: pdn-soundmodem
+Version: 0.128.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 107988
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), libasound2 | libasound2t64, libsqlite3-0 (>= 3.34), adduser
+Filename: pool/pdn-soundmodem_0.128.0_amd64.deb
+Size: 33302016
+MD5sum: a465048f73dbb9ada428baa47b8610ac
+SHA1: 80eb8a9088545cb35e8526e3cd9bc59607af8b58
+SHA256: 2482287f46e070ef819c47474c802ce0662eda51098ce997055e0a08bb69dea5
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-soundmodem
+Description: Headless soundcard packet-radio modem (KISS TCP)
+ AFSK 1200, BPSK 300 / QPSK 2400 / QPSK 3600 (IL2P+CRC), 9600 baseband
+ (classic G3RUH and IL2P) and FX.25, with native DCD, p-persistent CSMA,
+ serial/CM108 PTT and a multi-client KISS-over-TCP server.
+ .
+ Ships a systemd unit, enabled and started on install with a starter config that
+ listens to nothing. Open http://THIS-MACHINE:8107/config in a browser to set the
+ station up, or edit /etc/pdn-soundmodem/soundmodem.json for your sound device and
+ PTT and then "systemctl restart pdn-soundmodem".
+ .
+ A second modem on the same machine is a second config file and a template
+ instance: /etc/pdn-soundmodem/NAME.json and "systemctl enable --now
+ pdn-soundmodem@NAME". Instances are never enabled by the package.
+ .
+ AGPL-3.0-or-later, with some parts GPL-3.0-or-later; see
+ /usr/share/doc/pdn-soundmodem/copyright.
+
+Package: pdn-soundmodem
+Version: 0.128.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 122404
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), libasound2 | libasound2t64, libsqlite3-0 (>= 3.34), adduser
+Filename: pool/pdn-soundmodem_0.128.0_arm64.deb
+Size: 29066752
+MD5sum: 2660ac029c10584b9e4ad59228c643b2
+SHA1: f46318a89e688e15c720c9f4bd379f05d36d0b3f
+SHA256: 4c31ba406b5fe85a7f5928b12e9bc22ad03c46bb470052226527fafbf31dc6b4
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-soundmodem
+Description: Headless soundcard packet-radio modem (KISS TCP)
+ AFSK 1200, BPSK 300 / QPSK 2400 / QPSK 3600 (IL2P+CRC), 9600 baseband
+ (classic G3RUH and IL2P) and FX.25, with native DCD, p-persistent CSMA,
+ serial/CM108 PTT and a multi-client KISS-over-TCP server.
+ .
+ Ships a systemd unit, enabled and started on install with a starter config that
+ listens to nothing. Open http://THIS-MACHINE:8107/config in a browser to set the
+ station up, or edit /etc/pdn-soundmodem/soundmodem.json for your sound device and
+ PTT and then "systemctl restart pdn-soundmodem".
+ .
+ A second modem on the same machine is a second config file and a template
+ instance: /etc/pdn-soundmodem/NAME.json and "systemctl enable --now
+ pdn-soundmodem@NAME". Instances are never enabled by the package.
+ .
+ AGPL-3.0-or-later, with some parts GPL-3.0-or-later; see
+ /usr/share/doc/pdn-soundmodem/copyright.
+
+Package: pdn-soundmodem
+Version: 0.128.0
+Architecture: armhf
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 107016
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12), libasound2 | libasound2t64, libsqlite3-0 (>= 3.34), adduser
+Filename: pool/pdn-soundmodem_0.128.0_armhf.deb
+Size: 31813808
+MD5sum: 1c5c60058cf9d8d3c0562b8fcd6c6989
+SHA1: 3b8e4a98bceaef926aab897cce9e4c819fd21c35
+SHA256: d4397cae567d23a00a27eda1e6c42905e8f5a682c26ebb7ecd22e0d57a233fa3
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/packet-net/pdn-soundmodem
+Description: Headless soundcard packet-radio modem (KISS TCP)
+ AFSK 1200, BPSK 300 / QPSK 2400 / QPSK 3600 (IL2P+CRC), 9600 baseband
+ (classic G3RUH and IL2P) and FX.25, with native DCD, p-persistent CSMA,
+ serial/CM108 PTT and a multi-client KISS-over-TCP server.
+ .
+ Ships a systemd unit, enabled and started on install with a starter config that
+ listens to nothing. Open http://THIS-MACHINE:8107/config in a browser to set the
+ station up, or edit /etc/pdn-soundmodem/soundmodem.json for your sound device and
+ PTT and then "systemctl restart pdn-soundmodem".
+ .
+ A second modem on the same machine is a second config file and a template
+ instance: /etc/pdn-soundmodem/NAME.json and "systemctl enable --now
+ pdn-soundmodem@NAME". Instances are never enabled by the package.
+ .
+ AGPL-3.0-or-later, with some parts GPL-3.0-or-later; see
+ /usr/share/doc/pdn-soundmodem/copyright.
+
+Package: s5066-ip
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 72548
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6)
+Recommends: iproute2
+Suggests: s5066d
+Filename: pool/s5066-ip_0.3.0_amd64.deb
+Size: 24083224
+MD5sum: b77e3ab9ca282f1b3fb8a0af97ad17b8
+SHA1: 89d8391644ce640f6379120264b438ff52a9cfd9
+SHA256: 5f9c90ab81200581fa9dad7358177c0f42271ebe98258b0f6327364fe5e2a003
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/M0LTE.S5066
+Description: STANAG 5066 IP client (Annex U) on a tun device
+ Carries IPv4 and IPv6 over a STANAG 5066 node (s5066d, or another
+ implementation that serves the SIS) as the Annex U IP client on SAP 9. It
+ makes a Linux tun device; you add its addresses and routes. Each datagram
+ goes to the 5066 node its destination prefix maps to, ARQ or non-ARQ and at a
+ priority chosen per packet.
+ .
+ Installs a systemd unit that is NOT enabled: copy /etc/s5066-ip/example.json
+ to /etc/s5066-ip/s5066-ip.json, edit it, then "systemctl enable --now
+ s5066-ip". The service runs as a dynamic user with only CAP_NET_ADMIN.
+ .
+ AGPL-3.0-or-later; see /usr/share/doc/s5066-ip/copyright.
+
+Package: s5066-ip
+Version: 0.3.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 79716
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6)
+Recommends: iproute2
+Suggests: s5066d
+Filename: pool/s5066-ip_0.3.0_arm64.deb
+Size: 21427312
+MD5sum: 2fd84fd2c2410a6f4d8050a618ef52e5
+SHA1: 60a0d3167d57e4782b2c4818279b86e17977b13b
+SHA256: 7ae4bcb320e20b1993b80427c11273827798710bf9cbb788178e9b1614b9c513
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/M0LTE.S5066
+Description: STANAG 5066 IP client (Annex U) on a tun device
+ Carries IPv4 and IPv6 over a STANAG 5066 node (s5066d, or another
+ implementation that serves the SIS) as the Annex U IP client on SAP 9. It
+ makes a Linux tun device; you add its addresses and routes. Each datagram
+ goes to the 5066 node its destination prefix maps to, ARQ or non-ARQ and at a
+ priority chosen per packet.
+ .
+ Installs a systemd unit that is NOT enabled: copy /etc/s5066-ip/example.json
+ to /etc/s5066-ip/s5066-ip.json, edit it, then "systemctl enable --now
+ s5066-ip". The service runs as a dynamic user with only CAP_NET_ADMIN.
+ .
+ AGPL-3.0-or-later; see /usr/share/doc/s5066-ip/copyright.
+
+Package: s5066-mail
+Version: 0.3.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 79848
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), adduser
+Suggests: s5066d, postfix | mail-transport-agent
+Filename: pool/s5066-mail_0.3.0_arm64.deb
+Size: 21483012
+MD5sum: b68a2db601b177358d2b04f43f1858ae
+SHA1: 4c7841a8d1c476b9f39bc344d00b3a68c7499bb8
+SHA256: cb94e4fe722cf8c80c857427e92470b918cd8b1ad5129d6524bd528c5ef15cc2
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/M0LTE.S5066
+Description: STANAG 5066 CFTP mail gateway (Annex V)
+ Passes mail between an SMTP mail server and a STANAG 5066 node (s5066d, or
+ another implementation that serves the SIS) with the Compressed File
+ Transfer Protocol on SAP 12. Mail that arrives over HF goes to an SMTP relay;
+ a small SMTP listener takes mail for configured domains or addresses and
+ sends it by CFTP to the 5066 node each maps to. Mail waits in a spool while
+ it cannot go, is tried again, and is bounced when it cannot be delivered.
+ .
+ Installs a systemd unit that is NOT enabled: copy
+ /etc/s5066-mail/example.json to /etc/s5066-mail/s5066-mail.json, edit it,
+ then "systemctl enable --now s5066-mail". The service runs as the
+ s5066-mail user; its spool is /var/lib/s5066-mail.
+ .
+ AGPL-3.0-or-later; see /usr/share/doc/s5066-mail/copyright.
+
+Package: s5066-mail
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 72676
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), adduser
+Suggests: s5066d, postfix | mail-transport-agent
+Filename: pool/s5066-mail_0.3.0_amd64.deb
+Size: 24107752
+MD5sum: 17cdb49332b7015b06e955d454f18c2d
+SHA1: 02cbde9bf9bc51c44f4b72bef7e29869173d5d1e
+SHA256: 392276e971201a5145aadff830e6c48f12e5ec78b163cdf3921a9ecd78a4a4c0
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/M0LTE.S5066
+Description: STANAG 5066 CFTP mail gateway (Annex V)
+ Passes mail between an SMTP mail server and a STANAG 5066 node (s5066d, or
+ another implementation that serves the SIS) with the Compressed File
+ Transfer Protocol on SAP 12. Mail that arrives over HF goes to an SMTP relay;
+ a small SMTP listener takes mail for configured domains or addresses and
+ sends it by CFTP to the 5066 node each maps to. Mail waits in a spool while
+ it cannot go, is tried again, and is bounced when it cannot be delivered.
+ .
+ Installs a systemd unit that is NOT enabled: copy
+ /etc/s5066-mail/example.json to /etc/s5066-mail/s5066-mail.json, edit it,
+ then "systemctl enable --now s5066-mail". The service runs as the
+ s5066-mail user; its spool is /var/lib/s5066-mail.
+ .
+ AGPL-3.0-or-later; see /usr/share/doc/s5066-mail/copyright.
+
+Package: s5066-test
+Version: 0.3.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 83776
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6)
+Recommends: libasound2 | libasound2t64
+Filename: pool/s5066-test_0.3.0_arm64.deb
+Size: 22624504
+MD5sum: a8a9fa425828939b9ee20058dd9c1943
+SHA1: b5603a5681be1728c559fc5d03d9c172b4983c25
+SHA256: f1ae66f114e5686de80b59faa58ef46bb0f6e7744a0b358288d013207dd99c61
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/M0LTE.S5066
+Description: STANAG 5066 test client
+ A command-line client for any STANAG 5066 node that serves the SIS (s5066d,
+ or another implementation): send and receive, run scripts, and exercise the
+ node's services. Also a receive-only monitor that decodes every D_PDU heard
+ in a recording, UDP audio or a sound card (the card needs the ALSA library);
+ it never transmits.
+ .
+ AGPL-3.0-or-later AND GPL-3.0-or-later AND GPL-3.0-only (it links
+ pdn-soundmodem); see /usr/share/doc/s5066-test/copyright.
+
+Package: s5066-test
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 76560
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6)
+Recommends: libasound2 | libasound2t64
+Filename: pool/s5066-test_0.3.0_amd64.deb
+Size: 25267072
+MD5sum: 05ea12f0db79d0b817c43321e214915a
+SHA1: e9157c542be5edc142eb6643172d062dd6b9af63
+SHA256: f5f9559b238c3e5876e6fa69d055389b0733d67268fe5bfd72b9b8119802a655
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/M0LTE.S5066
+Description: STANAG 5066 test client
+ A command-line client for any STANAG 5066 node that serves the SIS (s5066d,
+ or another implementation): send and receive, run scripts, and exercise the
+ node's services. Also a receive-only monitor that decodes every D_PDU heard
+ in a recording, UDP audio or a sound card (the card needs the ALSA library);
+ it never transmits.
+ .
+ AGPL-3.0-or-later AND GPL-3.0-or-later AND GPL-3.0-only (it links
+ pdn-soundmodem); see /usr/share/doc/s5066-test/copyright.
+
+Package: s5066d
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 76344
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), libasound2 | libasound2t64, adduser
+Recommends: s5066-test
+Suggests: libhamlib-utils
+Filename: pool/s5066d_0.3.0_amd64.deb
+Size: 25193828
+MD5sum: e20a8884553171b876d8f429d4c27e2e
+SHA1: 532b9422881750cc83067e0bd6afbafd14fc12dc
+SHA256: 96809c21adbc01bac0a3ca5b730f230b8ad06d13159a25d4f17a1f57573bedf7
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/M0LTE.S5066
+Description: STANAG 5066 node with a sound card radio medium
+ One STANAG 5066 Edition 4 node over the MIL-STD-188-110D modem. Plays and
+ records the modem's audio through a USB sound card and keys the transmitter
+ through a CM108 interface's GPIO pin, or over CAT through Hamlib's rigctld,
+ which can also set the radio's frequency and mode; serves the SIS on a TCP
+ port.
+ .
+ Installs a systemd unit that is NOT enabled: copy one of the files in
+ /etc/s5066d to /etc/s5066d/s5066d.json, edit it, then "systemctl enable --now
+ s5066d". The service runs as the s5066d user, in the audio group, and the
+ package's udev rule gives that group the CM108 hidraw node.
+ .
+ AGPL-3.0-or-later AND GPL-3.0-or-later AND GPL-3.0-only (it links
+ pdn-soundmodem); see /usr/share/doc/s5066d/copyright.
+
+Package: s5066d
+Version: 0.3.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 83556
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), libasound2 | libasound2t64, adduser
+Recommends: s5066-test
+Suggests: libhamlib-utils
+Filename: pool/s5066d_0.3.0_arm64.deb
+Size: 22528924
+MD5sum: 81f2243bede73a32e49104cb994468d6
+SHA1: 173046c1dd99939e243a9367b18cabb5054138b6
+SHA256: 0d5b32179333dec9ef27dca0ec30378ef442f78bcc6ef0633f9f947b63545625
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/M0LTE.S5066
+Description: STANAG 5066 node with a sound card radio medium
+ One STANAG 5066 Edition 4 node over the MIL-STD-188-110D modem. Plays and
+ records the modem's audio through a USB sound card and keys the transmitter
+ through a CM108 interface's GPIO pin, or over CAT through Hamlib's rigctld,
+ which can also set the radio's frequency and mode; serves the SIS on a TCP
+ port.
+ .
+ Installs a systemd unit that is NOT enabled: copy one of the files in
+ /etc/s5066d to /etc/s5066d/s5066d.json, edit it, then "systemctl enable --now
+ s5066d". The service runs as the s5066d user, in the audio group, and the
+ package's udev rule gives that group the CM108 hidraw node.
+ .
+ AGPL-3.0-or-later AND GPL-3.0-or-later AND GPL-3.0-only (it links
+ pdn-soundmodem); see /usr/share/doc/s5066d/copyright.
+
+Package: tait-cli
+Version: 0.1.1
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 38476
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), zlib1g
+Filename: pool/tait-cli_0.1.1_amd64.deb
+Size: 30957340
+MD5sum: 308ee804b38e5b4cea26f67c1df7ffd7
+SHA1: 89d0160fe23c10f54b5d2c558ed4133c0e69f6da
+SHA256: 8072cda85779a8594098c344073ffa1b83185f4a1075f4a650220b4ea694318c
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/tait-cli
+Description: Tait TM8100/TM8200 CCDI command-line tool
+ A small shell for a Tait TM8100 or TM8200 mobile over its CCDI serial port:
+ run it against a port for an interactive prompt, or give it one command and it
+ prints the answer and exits. It reads the things the radio will tell you over
+ CCDI - model, serial number, firmware, band, current channel, signal level in
+ dBm and S-points, control-head display text and PA temperature - and can sit
+ watching the signal level until you stop it.
+ .
+ This is a self-contained build: it bundles the .NET runtime, so the machine it
+ runs on needs no .NET installed.
+ .
+ AGPL-3.0-or-later.
+
+Package: tait-cli
+Version: 0.1.1
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 36416
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), zlib1g
+Filename: pool/tait-cli_0.1.1_arm64.deb
+Size: 28911024
+MD5sum: f9ec72f9c08017d66ad151a6984c6750
+SHA1: 9178a855b8a8480f751a460a460e12ba9009e317
+SHA256: 53c229310c6c33e312b10197ba2606506cbb5561e7f203a8c08299e5f50f6123
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/tait-cli
+Description: Tait TM8100/TM8200 CCDI command-line tool
+ A small shell for a Tait TM8100 or TM8200 mobile over its CCDI serial port:
+ run it against a port for an interactive prompt, or give it one command and it
+ prints the answer and exits. It reads the things the radio will tell you over
+ CCDI - model, serial number, firmware, band, current channel, signal level in
+ dBm and S-points, control-head display text and PA temperature - and can sit
+ watching the signal level until you stop it.
+ .
+ This is a self-contained build: it bundles the .NET runtime, so the machine it
+ runs on needs no .NET installed.
+ .
+ AGPL-3.0-or-later.
+
+Package: tait-cli
+Version: 0.1.1
+Architecture: armhf
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 33620
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12), zlib1g
+Filename: pool/tait-cli_0.1.1_armhf.deb
+Size: 30213752
+MD5sum: 3918eb082c131b8f4faccc1f1dfe6acd
+SHA1: 366132521eda7e146f5137ecbe4f7c3128d71eaf
+SHA256: 3e2915ed4c59c4141f8c3e1c4a739e1981c578bb6e49c7c19919ed9614995a56
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/tait-cli
+Description: Tait TM8100/TM8200 CCDI command-line tool
+ A small shell for a Tait TM8100 or TM8200 mobile over its CCDI serial port:
+ run it against a port for an interactive prompt, or give it one command and it
+ prints the answer and exits. It reads the things the radio will tell you over
+ CCDI - model, serial number, firmware, band, current channel, signal level in
+ dBm and S-points, control-head display text and PA temperature - and can sit
+ watching the signal level until you stop it.
+ .
+ This is a self-contained build: it bundles the .NET runtime, so the machine it
+ runs on needs no .NET installed.
+ .
+ AGPL-3.0-or-later.
+
+Package: tait-codeplug
+Version: 0.16.0
+Architecture: amd64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 40888
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), zlib1g, ca-certificates, libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63
+Filename: pool/tait-codeplug_0.16.0_amd64.deb
+Size: 33346840
+MD5sum: 9e167610e5f649bc02f5f35703c76394
+SHA1: df70d0bdf2b51421a22f603679287607e2037485
+SHA256: cb092e0052e1c59c6ac04e3319de7c79fc4ca48b73b6618a9883009b77174ab3
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/tait-codeplug
+Description: Tait TM8100/TM8200 codeplug tool
+ Read, decode, edit and program the codeplug of a Tait TM8100 or TM8200 mobile
+ over a serial cable, without the Windows CPS. There is an interactive mode for
+ browsing and editing a radio or a saved file, and one-shot commands for
+ scripting, plus the Packet.NET upgrade profiles that set a radio up for a
+ packet modem in one step.
+ .
+ This is a self-contained build: it bundles the .NET runtime, so the machine it
+ runs on needs no .NET installed.
+ .
+ AGPL-3.0-or-later.
+
+Package: tait-codeplug
+Version: 0.16.0
+Architecture: armhf
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 35812
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 12), zlib1g, ca-certificates, libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63
+Filename: pool/tait-codeplug_0.16.0_armhf.deb
+Size: 32419148
+MD5sum: ac17aa2892541735b94c6f2e396f9abf
+SHA1: 14d87674642a744ad8bf6816a884356141a3ce97
+SHA256: 68ee2bf8fc14992b5ea61a215e674a8d1e61977fd3d419a6cbc86d3acdb125ef
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/tait-codeplug
+Description: Tait TM8100/TM8200 codeplug tool
+ Read, decode, edit and program the codeplug of a Tait TM8100 or TM8200 mobile
+ over a serial cable, without the Windows CPS. There is an interactive mode for
+ browsing and editing a radio or a saved file, and one-shot commands for
+ scripting, plus the Packet.NET upgrade profiles that set a radio up for a
+ packet modem in one step.
+ .
+ This is a self-contained build: it bundles the .NET runtime, so the machine it
+ runs on needs no .NET installed.
+ .
+ AGPL-3.0-or-later.
+
+Package: tait-codeplug
+Version: 0.16.0
+Architecture: arm64
+Maintainer: Tom Fanning M0LTE <tom@m0lte.uk>
+Installed-Size: 38800
+Depends: libc6 (>= 2.27), libgcc-s1, libstdc++6 (>= 6), zlib1g, ca-certificates, libicu80 | libicu79 | libicu78 | libicu77 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu69 | libicu68 | libicu67 | libicu66 | libicu63
+Filename: pool/tait-codeplug_0.16.0_arm64.deb
+Size: 31304256
+MD5sum: f478ce9754090341993a0c8291558621
+SHA1: 364e0a0264eed6568714854c8ca68740c688127a
+SHA256: 33e176207f9fe54afbeb907f702b5ad68d7e507bb39193659649d11f7869271e
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/M0LTE/tait-codeplug
+Description: Tait TM8100/TM8200 codeplug tool
+ Read, decode, edit and program the codeplug of a Tait TM8100 or TM8200 mobile
+ over a serial cable, without the Windows CPS. There is an interactive mode for
+ browsing and editing a radio or a saved file, and one-shot commands for
+ scripting, plus the Packet.NET upgrade profiles that set a radio up for a
+ packet modem in one step.
+ .
+ This is a self-contained build: it bundles the .NET runtime, so the machine it
+ runs on needs no .NET installed.
+ .
+ AGPL-3.0-or-later.
+
